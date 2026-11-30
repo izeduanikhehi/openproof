@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/OWNER/openproof/spec/role-test.schema.json",
+  "title": "OpenProof role test",
+  "description": "Structure of an OpenProof role test. Version 0.1, draft for community review.",
+  "type": "object",
+  "required": ["id", "version", "title", "status", "skills", "licence", "delivery", "sections", "scoring"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "title": { "type": "string", "minLength": 3 },
+    "summary": { "type": "string" },
+    "status": { "enum": ["draft", "pilot", "stable"] },
+    "language": { "type": "string", "default": "en" },
+    "licence": { "type": "string" },
+    "skills": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "delivery": {
+      "type": "object",
+      "required": ["time_limit_minutes", "channels", "randomise_item_order", "randomise_option_order"],
+      "additionalProperties": false,
+      "properties": {
+        "time_limit_minutes": { "type": "integer", "minimum": 5, "maximum": 180 },
+        "channels": { "type": "array", "minItems": 1, "items": { "enum": ["web", "whatsapp"] } },
+        "randomise_item_order": { "type": "boolean" },
+        "randomise_option_order": { "type": "boolean" },
+        "retake_wait_days": { "type": "integer", "minimum": 0, "default": 30 },
+        "accommodations": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "draw", "items"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "instructions": { "type": "string" },
+          "draw": { "type": "integer", "minimum": 1 },
+          "items": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/item" } }
+        }
+      }
+    },
+    "scoring": {
+      "type": "object",
+      "required": ["max_points", "levels", "human_review"],
+      "additionalProperties": false,
+      "properties": {
+        "max_points": { "type": "integer", "minimum": 1 },
+        "levels": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "required": ["level", "name", "min_percent"],
+            "additionalProperties": false,
+            "properties": {
+              "level": { "type": "integer", "minimum": 1, "maximum": 5 },
+              "name": { "type": "string" },
+              "min_percent": { "type": "number", "minimum": 0, "maximum": 100 },
+              "description": { "type": "string" }
+            }
+          }
+        },
+        "human_review": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "item": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["id", "type", "skill", "prompt", "options", "answer", "points", "rationale"],
+          "additionalProperties": false,
+          "properties": {
+            "id": { "type": "string" },
+            "type": { "const": "mcq" },
+            "skill": { "type": "string" },
+            "prompt": { "type": "string" },
+            "options": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 4,
+              "items": {
+                "type": "object",
+                "required": ["id", "text"],
+                "additionalProperties": false,
+                "properties": { "id": { "type": "string" }, "text": { "type": "string" } }
+              }
+            },
+            "answer": { "type": "string" },
+            "points": { "type": "integer", "minimum": 1 },
+            "rationale": { "type": "string" }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["id", "type", "skill", "prompt", "rubric"],
+          "additionalProperties": false,
+          "properties": {
+            "id": { "type": "string" },
+            "type": { "const": "written" },
+            "skill": { "type": "string" },
+            "prompt": { "type": "string" },
+            "max_words": { "type": "integer", "minimum": 20 },
+            "rubric": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": ["criterion", "max_points", "scores"],
+                "additionalProperties": false,
+                "properties": {
+                  "criterion": { "type": "string" },
+                  "max_points": { "type": "integer", "const": 4 },
+                  "scores": {
+                    "type": "object",
+                    "required": ["0", "2", "4"],
+                    "additionalProperties": { "type": "string" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

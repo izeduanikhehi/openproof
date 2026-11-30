@@ -1,0 +1,252 @@
+{
+  "id": "customer-support-specialist",
+  "version": "0.1.0",
+  "title": "Customer Support Specialist",
+  "summary": "Measures how well someone handles customer messages, makes sound judgement calls and writes clear, kind replies. Suitable for chat, email and phone support roles.",
+  "status": "draft",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "skills": [
+    { "id": "empathy", "description": "Recognises how the customer feels and responds in a way that calms and reassures them" },
+    { "id": "problem-solving", "description": "Finds the real issue behind a message and the fastest route to fixing it" },
+    { "id": "judgement", "description": "Knows when to follow policy, when to escalate and how to protect the customer and the business" },
+    { "id": "prioritisation", "description": "Decides what to handle first when several things need attention" },
+    { "id": "written-communication", "description": "Writes replies that are clear, accurate, warm and easy to act on" }
+  ],
+  "delivery": {
+    "time_limit_minutes": 35,
+    "channels": ["web", "whatsapp"],
+    "randomise_item_order": true,
+    "randomise_option_order": true,
+    "retake_wait_days": 30,
+    "accommodations": ["Extra time of 25% on request", "Screen-reader friendly text", "Text-only delivery for low bandwidth"]
+  },
+  "sections": [
+    {
+      "id": "messages",
+      "title": "Handling customer messages",
+      "instructions": "Choose the best response for each situation.",
+      "draw": 4,
+      "items": [
+        {
+          "id": "msg-01",
+          "type": "mcq",
+          "skill": "empathy",
+          "prompt": "A customer writes: \"This is the third time I've contacted you about my missing order. Nobody cares.\" What should your first sentence be?",
+          "options": [
+            { "id": "a", "text": "\"Please send me your order number.\"" },
+            { "id": "b", "text": "\"I'm sorry you've had to contact us three times. That's frustrating, and I'm going to sort this out with you now.\"" },
+            { "id": "c", "text": "\"Our records show you have only contacted us twice.\"" },
+            { "id": "d", "text": "\"Delivery delays are caused by our courier, not by us.\"" }
+          ],
+          "answer": "b",
+          "points": 2,
+          "rationale": "Acknowledge the frustration and take ownership before asking for details. Correcting the customer or blaming others makes things worse."
+        },
+        {
+          "id": "msg-02",
+          "type": "mcq",
+          "skill": "problem-solving",
+          "prompt": "A customer says the app \"isn't working\". What is the most useful thing to ask first?",
+          "options": [
+            { "id": "a", "text": "\"Have you tried deleting and reinstalling the app?\"" },
+            { "id": "b", "text": "\"What were you trying to do, and what happened instead?\"" },
+            { "id": "c", "text": "\"Which phone do you have?\"" },
+            { "id": "d", "text": "\"Is your internet working?\"" }
+          ],
+          "answer": "b",
+          "points": 2,
+          "rationale": "One open question about what they tried and what happened usually reveals the real problem fastest. The other questions may be useful later."
+        },
+        {
+          "id": "msg-03",
+          "type": "mcq",
+          "skill": "written-communication",
+          "prompt": "You need to tell a customer their refund will take 5 to 7 working days. Which reply is best?",
+          "options": [
+            { "id": "a", "text": "\"Refund processed. 5-7 WD.\"" },
+            { "id": "b", "text": "\"Your refund has been processed in accordance with our standard reimbursement timeline policy.\"" },
+            { "id": "c", "text": "\"Good news: your refund is on its way. It should reach your account within 5 to 7 working days. If it hasn't arrived by then, reply here and I'll chase it for you.\"" },
+            { "id": "d", "text": "\"Refunds can take a while, please be patient.\"" }
+          ],
+          "answer": "c",
+          "points": 2,
+          "rationale": "Clear, warm and specific, and it tells the customer exactly what to do if something goes wrong."
+        },
+        {
+          "id": "msg-04",
+          "type": "mcq",
+          "skill": "empathy",
+          "prompt": "A customer is rude and uses insulting language, but their complaint is valid. What do you do?",
+          "options": [
+            { "id": "a", "text": "Refuse to help until they apologise." },
+            { "id": "b", "text": "Stay calm, address the valid complaint, and if the abuse continues, follow your team's policy for abusive messages." },
+            { "id": "c", "text": "Reply in the same tone so they know how it feels." },
+            { "id": "d", "text": "Ignore the message." }
+          ],
+          "answer": "b",
+          "points": 2,
+          "rationale": "Separate the behaviour from the problem. Solve the problem, protect yourself and use the agreed process if abuse continues."
+        },
+        {
+          "id": "msg-05",
+          "type": "mcq",
+          "skill": "problem-solving",
+          "prompt": "A customer was charged twice for one order. You can see both payments. What is the best next step?",
+          "options": [
+            { "id": "a", "text": "Tell them to contact their bank." },
+            { "id": "b", "text": "Confirm the duplicate charge, start the refund for the extra payment, and tell them when to expect it." },
+            { "id": "c", "text": "Ask them to send a screenshot of their bank statement before you do anything." },
+            { "id": "d", "text": "Wait to see if the second payment cancels itself." }
+          ],
+          "answer": "b",
+          "points": 2,
+          "rationale": "You already have the evidence, so act on it. Asking for proof you can already see wastes the customer's time."
+        },
+        {
+          "id": "msg-06",
+          "type": "mcq",
+          "skill": "written-communication",
+          "prompt": "A customer writes in a mix of English and Pidgin. What is the best approach?",
+          "options": [
+            { "id": "a", "text": "Ask them to write in proper English." },
+            { "id": "b", "text": "Reply in clear, simple English, and match their friendly tone where it fits your team's style." },
+            { "id": "c", "text": "Escalate to a manager." },
+            { "id": "d", "text": "Reply with a standard template." }
+          ],
+          "answer": "b",
+          "points": 2,
+          "rationale": "Meet customers where they are. Clear, simple language with a matching tone builds trust; correcting how someone writes does not."
+        }
+      ]
+    },
+    {
+      "id": "judgement",
+      "title": "Judgement and priorities",
+      "instructions": "Choose the best course of action.",
+      "draw": 3,
+      "items": [
+        {
+          "id": "jdg-01",
+          "type": "mcq",
+          "skill": "judgement",
+          "prompt": "A caller says they are the account holder's brother and asks you to change the account's phone number. What do you do?",
+          "options": [
+            { "id": "a", "text": "Change it, since they know the account holder's name." },
+            { "id": "b", "text": "Explain politely that only the account holder can make this change, and tell them how the account holder can do it." },
+            { "id": "c", "text": "Change it, but make a note on the account." },
+            { "id": "d", "text": "Hang up." }
+          ],
+          "answer": "b",
+          "points": 2,
+          "rationale": "Changing contact details for someone other than the account holder is a common route to fraud. Be helpful, but protect the account."
+        },
+        {
+          "id": "jdg-02",
+          "type": "mcq",
+          "skill": "prioritisation",
+          "prompt": "You have four messages waiting. Which should you answer first?",
+          "options": [
+            { "id": "a", "text": "A question about opening hours, waiting 20 minutes." },
+            { "id": "b", "text": "A customer who says they cannot log in, waiting 10 minutes." },
+            { "id": "c", "text": "A customer reporting money taken from their account that they did not authorise, waiting 2 minutes." },
+            { "id": "d", "text": "A thank-you message, waiting 30 minutes." }
+          ],
+          "answer": "c",
+          "points": 2,
+          "rationale": "Possible fraud or financial loss is the most urgent and time-sensitive, even though it arrived last."
+        },
+        {
+          "id": "jdg-03",
+          "type": "mcq",
+          "skill": "judgement",
+          "prompt": "A customer asks for a refund 10 days after the 7-day refund window closed. They say they were in hospital. What is the best response?",
+          "options": [
+            { "id": "a", "text": "Refuse, because policy is policy." },
+            { "id": "b", "text": "Approve it immediately without checking with anyone." },
+            { "id": "c", "text": "Show understanding, explain that it is outside the usual window, and ask your lead whether an exception can be made, telling the customer when you'll come back to them." },
+            { "id": "d", "text": "Ask them to send their hospital records." }
+          ],
+          "answer": "c",
+          "points": 2,
+          "rationale": "Good judgement respects policy but recognises genuine exceptions, uses the right approval route, and keeps the customer informed. Asking for medical records is intrusive."
+        },
+        {
+          "id": "jdg-04",
+          "type": "mcq",
+          "skill": "judgement",
+          "prompt": "You notice ten customers in one hour reporting the same payment error. What should you do?",
+          "options": [
+            { "id": "a", "text": "Keep answering each customer individually." },
+            { "id": "b", "text": "Report it straight away to the team that can fix it as a possible wider problem, and agree a holding message for customers." },
+            { "id": "c", "text": "Tell customers to try again tomorrow." },
+            { "id": "d", "text": "Post about it on social media." }
+          ],
+          "answer": "b",
+          "points": 2,
+          "rationale": "A pattern suggests a wider fault. Escalating fast fixes it for everyone, and a consistent holding message keeps customers informed."
+        },
+        {
+          "id": "jdg-05",
+          "type": "mcq",
+          "skill": "prioritisation",
+          "prompt": "You promised to call a customer back at 3pm, but at 2:55pm your manager asks you to join an urgent meeting. What do you do?",
+          "options": [
+            { "id": "a", "text": "Skip the call; the meeting is more important." },
+            { "id": "b", "text": "Send the customer a quick message explaining you'll call at a new specific time, or ask a colleague to make the call." },
+            { "id": "c", "text": "Call the customer later whenever you are free." },
+            { "id": "d", "text": "Refuse to join the meeting." }
+          ],
+          "answer": "b",
+          "points": 2,
+          "rationale": "Keep your promise or reset it clearly. Customers forgive a delay they are told about, not one they discover."
+        }
+      ]
+    },
+    {
+      "id": "written",
+      "title": "Written reply",
+      "instructions": "Write the reply you would send. Two reviewers will score it using the rubric below.",
+      "draw": 1,
+      "items": [
+        {
+          "id": "wrt-01",
+          "type": "written",
+          "skill": "written-communication",
+          "prompt": "A customer writes on WhatsApp: \"I paid for next-day delivery for my daughter's birthday present. It's now two days late and her birthday was yesterday. I want my money back.\" The tracking shows the parcel will arrive tomorrow. You can refund the delivery fee yourself; a full refund needs your lead's approval. Write your reply.",
+          "max_words": 150,
+          "rubric": [
+            { "criterion": "Empathy and ownership", "max_points": 4, "scores": { "0": "No acknowledgement of the missed birthday", "2": "Generic apology", "4": "Specific, sincere acknowledgement of the missed birthday and clear ownership" } },
+            { "criterion": "Accuracy", "max_points": 4, "scores": { "0": "Wrong or invented information", "2": "Mostly correct but vague", "4": "States the delivery date correctly and stays within what they are allowed to do" } },
+            { "criterion": "Resolution", "max_points": 4, "scores": { "0": "No action offered", "2": "Offers one action without explaining next steps", "4": "Refunds the delivery fee, requests full-refund approval and says when the customer will hear back" } },
+            { "criterion": "Clarity and tone", "max_points": 4, "scores": { "0": "Confusing or cold", "2": "Clear but stiff or too long", "4": "Short, warm, easy to read on a phone" } }
+          ]
+        },
+        {
+          "id": "wrt-02",
+          "type": "written",
+          "skill": "written-communication",
+          "prompt": "A small business owner emails: \"Your invoice says I owe 3 months but I cancelled after the first month. I have the cancellation email.\" Your system shows the cancellation was received but not processed because of an error on your side. Write your reply.",
+          "max_words": 150,
+          "rubric": [
+            { "criterion": "Empathy and ownership", "max_points": 4, "scores": { "0": "Defensive or blames the customer", "2": "Apologises without owning the error", "4": "Owns the error plainly and apologises for the worry caused" } },
+            { "criterion": "Accuracy", "max_points": 4, "scores": { "0": "Wrong or invented information", "2": "Mostly correct but vague", "4": "Confirms the cancellation date and the correct amount owed" } },
+            { "criterion": "Resolution", "max_points": 4, "scores": { "0": "No action offered", "2": "Promises to look into it", "4": "Cancels the extra charges, confirms a corrected invoice and gives a timeframe" } },
+            { "criterion": "Clarity and tone", "max_points": 4, "scores": { "0": "Confusing or cold", "2": "Clear but stiff or too long", "4": "Professional, warm and concise" } }
+          ]
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "max_points": 30,
+    "levels": [
+      { "level": 1, "name": "Foundation", "min_percent": 0, "description": "Knows the basics; needs close guidance" },
+      { "level": 2, "name": "Developing", "min_percent": 40, "description": "Handles routine messages with some support" },
+      { "level": 3, "name": "Proficient", "min_percent": 55, "description": "Handles most customer issues independently" },
+      { "level": 4, "name": "Advanced", "min_percent": 70, "description": "Handles complex and sensitive cases; can coach others" },
+      { "level": 5, "name": "Expert", "min_percent": 85, "description": "Sets standards and improves how the team works" }
+    ],
+    "human_review": "Multiple-choice items (14 points) are scored automatically. The written reply (16 points) is scored by two trained reviewers using the rubric; if they differ by more than one point on any criterion, a third reviewer decides."
+  }
+}
