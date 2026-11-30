@@ -4,10 +4,10 @@ Thank you for helping. You don't need to write code to contribute.
 
 ## Ways to help
 
-- **Try a test.** Read [tests/customer-support-specialist.json](tests/customer-support-specialist.json) and tell us which questions felt unclear, unfair or out of touch with real work.
+- **Try a test.** Read [customer-support-specialist.json](customer-support-specialist.json) and tell us which questions felt unclear, unfair or out of touch with real work.
 - **Suggest a role.** Open an issue naming a role you'd like tested and the skills it needs.
 - **Write questions.** Propose new scenarios for an existing test. Good questions are based on real work situations, use plain English, and avoid knowledge that depends on culture or background.
-- **Review the bias-audit method.** If you work in assessment, statistics or fairness, we would value your review of [docs/bias-audit.md](docs/bias-audit.md).
+- **Review the bias-audit method.** If you work in assessment, statistics or fairness, we would value your review of [bias-audit.md](bias-audit.md).
 - **Build.** We need help with credential signing and verification, a WhatsApp delivery bot and a lightweight web test runner.
 
 ## How to contribute

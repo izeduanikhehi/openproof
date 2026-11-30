@@ -27,7 +27,7 @@ For each test version and each group:
 
 ## What happens when something is flagged
 
-1. A review group, including members of the talent advisory council (see [GOVERNANCE.md](../GOVERNANCE.md)), examines the flagged test or question.
+1. A review group, including members of the talent advisory council (see [GOVERNANCE.md](GOVERNANCE.md)), examines the flagged test or question.
 2. Questions found to be unfair are rewritten or removed, and the test gets a new version.
 3. The finding and the fix are published in the audit report.
 4. Credentials already issued stay valid, and their holders can retake the new version free of charge.

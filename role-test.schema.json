@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/OWNER/openproof/spec/role-test.schema.json",
+  "$id": "https://github.com/izeduanikhehi/openproof/blob/main/role-test.schema.json",
   "title": "OpenProof role test",
   "description": "Structure of an OpenProof role test. Version 0.1, draft for community review.",
   "type": "object",

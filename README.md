@@ -39,24 +39,18 @@ Every release comes with a **public bias audit** of pass rates across groups.
 
 ## What's in this repository
 
-```
-openproof/
-├── README.md                  You are here
-├── spec/
-│   ├── test-format.md         How an OpenProof role test is structured
-│   └── role-test.schema.json  JSON Schema for role tests
-├── tests/
-│   └── customer-support-specialist.json   Sample role test (draft)
-├── credentials/
-│   └── example-credential.json            Sample Open Badges 3.0 credential
-├── docs/
-│   ├── bias-audit.md          How we check tests for unfair outcomes
-│   ├── roadmap.md             12-month plan
-│   └── index.html             Project website (GitHub Pages)
-├── GOVERNANCE.md              How decisions are made
-├── CONTRIBUTING.md            How to help
-└── LICENSING.md               What licences apply
-```
+| File | What it is |
+|---|---|
+| [test-format.md](test-format.md) | How an OpenProof role test is structured |
+| [role-test.schema.json](role-test.schema.json) | Machine-readable format for role tests (JSON Schema) |
+| [customer-support-specialist.json](customer-support-specialist.json) | Sample role test (draft) |
+| [example-credential.json](example-credential.json) | Sample Open Badges 3.0 credential |
+| [bias-audit.md](bias-audit.md) | How we check tests for unfair outcomes |
+| [roadmap.md](roadmap.md) | 12-month plan |
+| [GOVERNANCE.md](GOVERNANCE.md) | How decisions are made |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to help |
+| [LICENSING.md](LICENSING.md) | What licences apply |
+| [index.html](index.html) | Project website, live at [izeduanikhehi.github.io/openproof](https://izeduanikhehi.github.io/openproof/) |
 
 ## Where this comes from
 

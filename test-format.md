@@ -2,7 +2,7 @@
 
 **Version 0.1 (draft for community review)**
 
-This document describes how an OpenProof role test is structured, delivered and scored. The machine-readable version is [`role-test.schema.json`](role-test.schema.json). A complete example is [`tests/customer-support-specialist.json`](../tests/customer-support-specialist.json).
+This document describes how an OpenProof role test is structured, delivered and scored. The machine-readable version is [`role-test.schema.json`](role-test.schema.json). A complete example is [`customer-support-specialist.json`](customer-support-specialist.json).
 
 ## Design goals
 
@@ -71,4 +71,4 @@ People can retake a test after a waiting period set in the test file (default 30
 
 - Every change to items, answer keys or thresholds creates a new version.
 - Credentials record the exact test version, so a level always means what it meant at the time.
-- A test moves from `draft` to `pilot` after community review, and from `pilot` to `stable` after a published bias audit (see [docs/bias-audit.md](../docs/bias-audit.md)).
+- A test moves from `draft` to `pilot` after community review, and from `pilot` to `stable` after a published bias audit (see [bias-audit.md](bias-audit.md)).
